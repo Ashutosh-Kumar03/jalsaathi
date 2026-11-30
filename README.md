@@ -20,7 +20,6 @@ Track 7: Climate, Energy and Resource Efficiency. Problem: Monitoring and Reduci
 - Arpit Singh Chauhan
 - Harshit Goyal
 - Abhinav Sahu
-- Sartaaj Singh Rathi
 
 
 ## The problem
